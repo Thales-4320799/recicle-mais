@@ -4,7 +4,7 @@ Sistema web de incentivo à reciclagem onde usuários acumulam pontos ao entrega
 
 ## 📋 Sobre o Projeto
 
-Sistema criado para Atividade Extensionista II - UNINTER
+Sistema criado para Atividade Extensionista II - UNINTER.
 O **Recicle+** é um sistema de gamificação para reciclagem que visa incentivar práticas sustentáveis através de recompensas. Os usuários podem:
 
 - 🗑️ Registrar entregas de materiais recicláveis (Plástico, Papel, Vidro, Metal)
@@ -33,7 +33,7 @@ O **Recicle+** é um sistema de gamificação para reciclagem que visa incentiva
 
 1. **Clone o repositório:**
 ```bash
-git clone https://github.com/Thales-Portela/recicle-mais.git
+git clone https://github.com/Thales-4320799/recicle-mais.git
 cd recicle-mais
 ```
 
